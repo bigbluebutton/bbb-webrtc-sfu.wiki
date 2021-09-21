@@ -1,4 +1,4 @@
-### I've assembled a quick cheatsheet for the curious about running mediasoup (non dockerized environment):
+### I've assembled a quick cheatsheet for the curious about running mediasoup (non dockerized environment)
 
 
 1. `git clone https://github.com/bigbluebutton/bbb-webrtc-sfu.git`
