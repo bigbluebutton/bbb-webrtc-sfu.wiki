@@ -11,7 +11,7 @@
 4. Set https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/5835e76748ede4c328becf78d42c99fc3410f186/config/default.example.yml#L309-L310
     * Server: if NAT, listenIp: 0.0.0.0, announcedIp: pub-IP
     * Server: if ~NAT, listenIp: pub-IP
-    * It's an array, so you can set an ip: <IPv6>  entry as well
+    * It's an array, so you can set an ip: \<IPv6\>  entry as well
 5. https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/5835e76748ede4c328becf78d42c99fc3410f186/config/default.example.yml#L329-L330
     * Same as step 4 but single stack (just used internally, listen only/mic interop stuff, so prefer IPv4)
 6. Instruct webrtc-sfu to load the mediasoup adapter: https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/5835e76748ede4c328becf78d42c99fc3410f186/config/default.example.yml#L135-L139
