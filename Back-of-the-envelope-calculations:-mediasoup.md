@@ -7,7 +7,8 @@
    * Let $SERVER_IPv6 be your server's IPv6
    * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.webrtc.listenIps[1].announcedIp $SERVER_IPv6`
 3. Follow https://github.com/bigbluebutton/bigbluebutton/pull/13112 to control mediasoup usage per meeting (metadata) or server (settings.yml) and then `sudo bbb-conf --restart`
-
+   * If you're going to use mediasoup server wide, we recommend running the following command as an _optional_ optimization:
+     - `yq w -i /etc/bigbluebutton/bbb-html5.yml public.app.kurento.signalCandidates false`
 
 ## Using mediasoup in a development environment
 
