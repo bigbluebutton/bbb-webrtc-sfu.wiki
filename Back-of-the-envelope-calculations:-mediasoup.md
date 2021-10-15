@@ -1,4 +1,4 @@
-## Setting mediasoup in a 2.4 (> RC.2) installation
+## Using mediasoup in a 2.4 (> RC.2) installation
 1. If your server is behind NAT (otherwise skip to step 2):
    * Let $SERVER_IPv4 be your server's IPv4
    * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.webrtc.listenIps[0].announcedIp $SERVER_IPv4`
