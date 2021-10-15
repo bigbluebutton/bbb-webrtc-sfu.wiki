@@ -1,5 +1,15 @@
-### I've assembled a quick cheatsheet for the curious about running mediasoup (non dockerized environment)
+## Setting mediasoup in a 2.4 (> RC.2) installation
+1. If your server is behind NAT (otherwise skip to step 2):
+   * Let $SERVER_IPv4 be your server's IPv4
+   * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.webrtc.listenIps[0].announcedIp $SERVER_IPv4`
+   * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.plainRtp.listenIp.announcedIp $SERVER_IPv4`
+2. If you wish to enable IPv6 in mediasoup (otherwise skip to step 3):
+   * Let $SERVER_IPv6 be your server's IPv6
+   * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.webrtc.listenIps[1].announcedIp $SERVER_IPv6`
+3. Follow https://github.com/bigbluebutton/bigbluebutton/pull/13112 to control mediasoup usage per meeting (metadata) or server (settings.yml) and then `sudo bbb-conf --restart`
 
+
+## Using mediasoup in a development environment
 
 1. `git clone https://github.com/bigbluebutton/bbb-webrtc-sfu.git`
 2. `npm install -D`
