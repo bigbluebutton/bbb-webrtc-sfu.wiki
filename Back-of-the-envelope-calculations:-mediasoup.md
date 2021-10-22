@@ -16,9 +16,6 @@
 
 1. `git clone https://github.com/bigbluebutton/bbb-webrtc-sfu.git`
 2. `npm install`
-    * https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/5835e76748ede4c328becf78d42c99fc3410f186/package.json#L29-L31
-    *  mediasoup related stuff is listed as dev dependencies; so you can either install them separately or run npm install -D 
-     (or NODE_ENV=development)
 3. `cp /usr/local/bigbluebutton/bbb-webrtc-sfu/config/default.yml <CLONE_DIR>/bbb-webrtc-sfu/config/`
     * Or set up a new default.yml on your own if you know your way around it
 4. Set https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/5835e76748ede4c328becf78d42c99fc3410f186/config/default.example.yml#L309-L310
