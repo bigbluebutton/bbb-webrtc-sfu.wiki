@@ -15,7 +15,7 @@
 ## Using mediasoup in a development environment
 
 1. `git clone https://github.com/bigbluebutton/bbb-webrtc-sfu.git`
-2. `npm install -D`
+2. `npm install`
     * https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/5835e76748ede4c328becf78d42c99fc3410f186/package.json#L29-L31
     *  mediasoup related stuff is listed as dev dependencies; so you can either install them separately or run npm install -D 
      (or NODE_ENV=development)
