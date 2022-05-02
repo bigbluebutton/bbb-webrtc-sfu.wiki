@@ -1,6 +1,6 @@
 ## Using mediasoup in BigBlueButton 2.4
 
-1. If your server is behind NAT (otherwise skip to step 2):
+1. If your server is behind NAT or the public IPs are in a network interface other than the default (otherwise skip to step 2):
    * Let $SERVER_IPv4 be your server's **public IPv4**
    * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.webrtc.listenIps[0].ip "0.0.0.0"`
    * `yq w -i /etc/bigbluebutton/bbb-webrtc-sfu/production.yml mediasoup.webrtc.listenIps[0].announcedIp $SERVER_IPv4`
