@@ -12,3 +12,11 @@
 3. Follow https://github.com/bigbluebutton/bigbluebutton/pull/13112 to control mediasoup usage per meeting (metadata) or server (settings.yml) and then `sudo bbb-conf --restart`
    * If you're going to use mediasoup server wide, we recommend running the following command as an _optional_ optimization:
      - `yq w -i /etc/bigbluebutton/bbb-html5.yml public.kurento.signalCandidates false`
+
+
+***
+
+
+## Using mediasoup in BigBlueButton 2.5 or higher
+
+Refer to the [to the docs in the code repository](https://github.com/bigbluebutton/bbb-webrtc-sfu/blob/development/docs/mediasoup.md#using-mediasoup-in-bigbluebutton-25=).
